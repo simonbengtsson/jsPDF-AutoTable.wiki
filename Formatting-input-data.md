@@ -1,4 +1,4 @@
-There are three ways of formatting the input data which can be useful in different situations. **OBS!** These docs are a work in progress and contains some information only applicable for version 2.0. 
+There are three ways of formatting the input data which can be useful in different situations. **OBS!** These docs are a work in progress and contains some information only applicable for the unreleased version 2.0. 
 
 ### Array data format
 This is the simplest and most concise way of drawing a table.
