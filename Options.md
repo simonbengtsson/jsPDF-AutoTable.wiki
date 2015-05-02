@@ -1,0 +1,1 @@
+Plenty of options described for the plugin.
