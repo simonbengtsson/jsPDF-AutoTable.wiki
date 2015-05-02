@@ -1,3 +1,5 @@
+There are three ways of formatting the input data which can be useful in different situations. **OBS!** These docs are a work in progress and contains some information only applicable for version 2.0. 
+
 ### Array data format
 This is the simplest and most concise way of drawing a table.
 
@@ -12,7 +14,7 @@ This is the simplest and most concise way of drawing a table.
     doc.autoTable(cols, data);
     doc.save("table.pdf");
 
-## Object only data format
+### Object only data format
 It can be useful to draw a table from a single object if you get the data from an api or similar. The headers will be the first object's keys.
 
     var data = [{
@@ -34,8 +36,10 @@ It can be useful to draw a table from a single object if you get the data from a
 
 
 
-## Object data format
+### Object data format
 Internally the data will always have this form which is important to know if you want to override the `renderCell` or `renderHeader` functions. This is also the most performance effective way of drawing a table as no transformation of the input data has to be done.
+
+Using this method you are also free to provide any additional information either for a column, row or cell.
 
     var cols = [
         {title: "Header 1", key: "header1"},
@@ -44,11 +48,11 @@ Internally the data will always have this form which is important to know if you
     ];
     
     var data = [{
-        "header1": "Data 1",
-        "header2": "Data 2",
+        "header1": {value: "Data 1", style: {background: "#fff"}, rowspan: 2, colspan: 2},
+        "header2": "Data 2", // Will not be drawn (could be left out) as rowspan is set for 'header1' above
         "header3": "Data 3",
     }, {
-        "header1": "Info 1",
+        "header1": "Info 1", // Will not be drawn (could be left out) as colspan is set for 'header1' above
         "header2": "Info 2",
         "header3": "Info 3",
     }, {
