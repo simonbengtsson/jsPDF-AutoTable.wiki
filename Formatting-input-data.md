@@ -48,12 +48,12 @@ Using this method you are also free to provide any additional information either
     ];
     
     var data = [{
-        "header1": {value: "Data 1", style: {background: "#fff"}, rowspan: 2, colspan: 2},
+        "header1": {value: "Data 1", rowspan: 2, colspan: 2},
         "header2": "Data 2", // Will not be drawn (could be left out) as rowspan is set for 'header1' above
         "header3": "Data 3",
     }, {
         "header1": "Info 1", // Will not be drawn (could be left out) as colspan is set for 'header1' above
-        "header2": "Info 2",
+        "header2": {"Info 2", style: {background: "#eee"}},
         "header3": "Info 3",
     }, {
         "header1": "Thing 1",
