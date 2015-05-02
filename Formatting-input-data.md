@@ -15,7 +15,7 @@ This is the simplest and most concise way of drawing a table.
     doc.save("table.pdf");
 
 ### Object only data format
-It can be useful to draw a table from a single object if you get the data from an api or similar. The headers will be the first object's keys.
+It can be useful to draw a table from a single object if you get the data from an api or similar. If you don't want any header simply set the columns parameter to false.
 
     var data = [{
         "Header 1": "Data 1",
@@ -31,9 +31,8 @@ It can be useful to draw a table from a single object if you get the data from a
         "Header 3": "Thing 3",
     }];
     var doc = new jsPDF('p', 'pt');
-    doc.autoTable(false, data);
+    doc.autoTable(data[0].keys(), data);
     doc.save("table.pdf");
-
 
 
 ### Object data format
@@ -53,10 +52,10 @@ Using this method you are also free to provide any additional information either
         "header3": "Data 3",
     }, {
         "header1": "Info 1", // Will not be drawn (could be left out) as colspan is set for 'header1' above
-        "header2": {"Info 2", style: {background: "#eee"}},
+        "header2": {value: "Info 2", style: {background: "#eee", textAlign: "right", verticalAlign: "bottom"}},
         "header3": "Info 3",
     }, {
         "header1": "Thing 1",
-        "header2": "Thing 2",
-        "header3": "Thing 3",
+        "header2": {value: "Thing 2", style: {fontSize: 8, fontFamily: "Helvetica", fontStyle: "italics"}},
+        "header3": {value: "Thing 3", style: {padding: 0, borderColor: "#ddd", borderSize: 2}},
     }];
