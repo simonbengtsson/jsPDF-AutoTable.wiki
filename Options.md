@@ -1,4 +1,4 @@
-All options for the plugin are listed below with it's default value and an explanation
+All options for the plugin are listed below with there default values and explanations
 
     var defaultOptions = {
         renderHeader: function (doc, pageNumber, settings) {},
