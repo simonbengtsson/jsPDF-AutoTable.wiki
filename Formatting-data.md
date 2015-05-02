@@ -36,9 +36,9 @@ It can be useful to draw a table from a single object if you get the data from a
 
 
 ### Object data format
-Internally the data will always have this form which is important to know if you want to override the `renderCell` or `renderHeader` functions. This is also the most performance effective way of drawing a table as no transformation of the input data has to be done.
+Internally the data will always have this form which is important to know if you want to override the `drawCell` function. This is also the most performance effective way of drawing a table as no transformation of the input data has to be done.
 
-Using this method you are also free to provide any additional information either for a column, row or cell.
+Using this method you are also free to provide any additional information either for a column, row or cell that you can use if you override the `drawCell` function.
 
     var cols = [
         {title: "Header 1", key: "header1"},
