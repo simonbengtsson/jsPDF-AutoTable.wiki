@@ -13,7 +13,7 @@ This is the simplest and most concise way of drawing a table.
     doc.save("table.pdf");
 
 ## Object only data format
-This can be useful way of drawing the data if you get the result from an api or similar. The headers will be the first object's keys.
+It can be useful to draw a table from a single object if you get the data from an api or similar. The headers will be the first object's keys.
 
     var data = [{
         "Header 1": "Data 1",
