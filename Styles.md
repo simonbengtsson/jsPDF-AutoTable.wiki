@@ -1,0 +1,1 @@
+There are multiple ways of providing styles for tables. General styles for the table, row styles, column styles or specific cell styles.
