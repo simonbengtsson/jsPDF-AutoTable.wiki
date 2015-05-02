@@ -9,6 +9,6 @@ All options for the plugin are listed below with there default values and explan
         style: {}, // See styling page for all styling options
         drawHeader: function (pageNumber, settings) {},
         drawFooter: function (lastCellPos, pageNumber, settings) {},
-        drawHeaderCell: function (key, value, settings) {},
-        drawCell: function (key, value, row, settings) {},
+        drawHeaderCell: function (cell, settings) {},
+        drawCell: function (cell, row, settings) {},
     }
