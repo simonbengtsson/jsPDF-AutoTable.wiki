@@ -1,4 +1,4 @@
-## Array data format
+### Array data format
 This is the simplest and most concise way of drawing a table.
 
     var cols = ["Header 1", "Header 2", "Header 3"];
