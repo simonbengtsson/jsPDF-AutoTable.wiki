@@ -10,9 +10,9 @@ This is the simplest and most concise way of drawing a table.
         ["Thing 1", "Thing 2", "Thing 3"]
     ];
         
-`var doc = new jsPDF('p', 'pt');`
-`doc.autoTable(cols, data);`
-`doc.save("table.pdf");`
+    var doc = new jsPDF('p', 'pt');
+    doc.autoTable(cols, data);
+    doc.save("table.pdf");
 
 ### Object only data format
 It can be useful to draw a table from a single object if you get the data from an api or similar. The headers will be the first object's keys.
