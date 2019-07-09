@@ -1,1 +1,1 @@
-Welcome to the jsPDF-AutoTable wiki!
+Docs are located in README.md
